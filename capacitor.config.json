@@ -1,0 +1,15 @@
+{
+  "appId": "com.example.pplcoach",
+  "appName": "PPL Coach",
+  "webDir": "www",
+  "backgroundColor": "#0e1117",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "launchAutoHide": true,
+      "backgroundColor": "#0e1117",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    }
+  }
+}
